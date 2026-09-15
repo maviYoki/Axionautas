@@ -8,19 +8,23 @@ func _physics_process(delta: float) -> void:
 	velocity.x = 0
 	velocity.y = 0
 	
-	if Input.is_action_pressed("ui_left"):
+	# Também reconhece a tecla A para esquerda
+	if Input.is_action_pressed("ui_left") || Input.is_key_pressed(KEY_A):
 		velocity.x -= speed
 		animated_sprite_2d.play("walk_left")
-		
-	if Input.is_action_pressed("ui_right"):
+	
+	# Também reconhece a tecla D para direita
+	if Input.is_action_pressed("ui_right") || Input.is_key_pressed(KEY_D):
 		velocity.x += speed
 		animated_sprite_2d.play("walk_right")
 	
-	if Input.is_action_pressed("ui_up"):
+	# Também reconhece a tecla W para cima
+	if Input.is_action_pressed("ui_up") || Input.is_key_pressed(KEY_W):
 		velocity.y -= speed
 		animated_sprite_2d.play("walk_up")
 	
-	if Input.is_action_pressed("ui_down"):
+	# Também reconhece a tecla S para baixo
+	if Input.is_action_pressed("ui_down") || Input.is_key_pressed(KEY_S):
 		velocity.y += speed
 		animated_sprite_2d.play("walk_down")
 		
