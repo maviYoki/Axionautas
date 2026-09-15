@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://vbhm4y0q88j4"]
+
+[ext_resource type="Texture2D" uid="uid://d2w454u1hbp5c" path="res://sprites/fundo_teste_verdadeiro.png" id="1_th188"]
+[ext_resource type="PackedScene" uid="uid://b73kn4kat6odq" path="res://scenes/player.tscn" id="2_p1qf1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_locnf"]
+size = Vector2(281, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v7ee7"]
+size = Vector2(10, 240)
+
+[node name="Battle" type="Node2D" unique_id=1057993931]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=415116739]
+texture = ExtResource("1_th188")
+centered = false
+
+[node name="Player" parent="." unique_id=1918725846 instance=ExtResource("2_p1qf1")]
+position = Vector2(128, 180)
+
+[node name="TopWall" type="StaticBody2D" parent="." unique_id=1712630792]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TopWall" unique_id=1733715934]
+position = Vector2(128, -5)
+shape = SubResource("RectangleShape2D_locnf")
+
+[node name="BottomWall" type="StaticBody2D" parent="." unique_id=1278035696]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BottomWall" unique_id=534829475]
+position = Vector2(128, 245)
+shape = SubResource("RectangleShape2D_locnf")
+
+[node name="LeftWall" type="StaticBody2D" parent="." unique_id=795776197]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftWall" unique_id=1625885948]
+position = Vector2(-5, 120)
+shape = SubResource("RectangleShape2D_v7ee7")
+
+[node name="RightWall" type="StaticBody2D" parent="." unique_id=2105580944]
+position = Vector2(261, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RightWall" unique_id=1586621548]
+position = Vector2(-5, 120)
+shape = SubResource("RectangleShape2D_v7ee7")
