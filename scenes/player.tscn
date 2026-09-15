@@ -139,7 +139,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_locnf"]
-size = Vector2(22, 32)
+size = Vector2(32, 34)
 
 [node name="Player" type="CharacterBody2D" unique_id=1918725846]
 script = ExtResource("1_g2els")
@@ -148,7 +148,7 @@ script = ExtResource("1_g2els")
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_l8ie1")
 animation = &"walk_up"
-frame_progress = 0.4479846
+frame_progress = 0.1731625
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1830695617]
 shape = SubResource("RectangleShape2D_locnf")
