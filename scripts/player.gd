@@ -27,5 +27,9 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_pressed("ui_down") || Input.is_key_pressed(KEY_S):
 		velocity.y += speed
 		animated_sprite_2d.play("walk_down")
+	
+	# Para a animação do personagem
+	if velocity.x == 0 && velocity.y == 0:
+		animated_sprite_2d.stop()
 		
 	move_and_collide(velocity * delta)
