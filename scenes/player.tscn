@@ -70,16 +70,16 @@ region = Rect2(48, 48, 16, 16)
 [sub_resource type="SpriteFrames" id="SpriteFrames_l8ie1"]
 animations = [{
 "frames": [{
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_g2els")
 }, {
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_qhqgy")
 }, {
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_dqkch")
 }, {
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_qlg0r")
 }],
 "loop": 1,
@@ -87,16 +87,16 @@ animations = [{
 "speed": 3.0
 }, {
 "frames": [{
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_3vyb7")
 }, {
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_tuyoq")
 }, {
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_fjrip")
 }, {
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_smehm")
 }],
 "loop": 1,
@@ -104,16 +104,16 @@ animations = [{
 "speed": 3.0
 }, {
 "frames": [{
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_ur7pv")
 }, {
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_y4r1p")
 }, {
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_d2wvv")
 }, {
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_3v2ag")
 }],
 "loop": 1,
@@ -121,16 +121,16 @@ animations = [{
 "speed": 3.0
 }, {
 "frames": [{
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_jej6c")
 }, {
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_f1ej7")
 }, {
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_oprun")
 }, {
-"duration": 1.0,
+"duration": 0.8,
 "texture": SubResource("AtlasTexture_a8ls1")
 }],
 "loop": 1,
@@ -139,14 +139,16 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_locnf"]
-size = Vector2(10, 14)
+size = Vector2(22, 32)
 
 [node name="Player" type="CharacterBody2D" unique_id=1918725846]
 script = ExtResource("1_g2els")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2119403570]
+scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_l8ie1")
 animation = &"walk_up"
+frame_progress = 0.4479846
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1830695617]
 shape = SubResource("RectangleShape2D_locnf")
