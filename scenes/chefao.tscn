@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://ruouy8hqwaoy"]
+
+[ext_resource type="Script" path="res://scripts/chefao.gd" id="1_0t3ms"]
+[ext_resource type="Texture2D" path="res://sprites/chefao.webp" id="1_8eius"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2bjto"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_8eius")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g41f5"]
+radius = 41.0
+height = 82.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_oi2tr"]
+radius = 35.0
+height = 78.0
+
+[node name="chefao" type="CharacterBody2D" unique_id=26701259]
+script = ExtResource("1_0t3ms")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=989581997]
+position = Vector2(-1, -1)
+scale = Vector2(0.703125, 0.6953125)
+sprite_frames = SubResource("SpriteFrames_2bjto")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=406782068]
+position = Vector2(-2, -1)
+shape = SubResource("CapsuleShape2D_g41f5")
+
+[node name="hitbox" type="Area2D" parent="." unique_id=227823314]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitbox" unique_id=1628635770]
+position = Vector2(-4, 1)
+shape = SubResource("CapsuleShape2D_oi2tr")
+debug_color = Color(0.96957296, 0.15426901, 0.22108632, 0.41960785)

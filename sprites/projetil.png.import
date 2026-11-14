@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cfe0nafjng0uu"
-path="res://.godot/imported/morango-assassino-teste-maluco.png-fe1eee04b5c07daa67ad1131ce15ab92.ctex"
+uid="uid://mldyhp7iu83r"
+path="res://.godot/imported/projetil.png-413a9fd30d69c41b7f15cdb2646e2e09.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/morango-assassino-teste-maluco.png"
-dest_files=["res://.godot/imported/morango-assassino-teste-maluco.png-fe1eee04b5c07daa67ad1131ce15ab92.ctex"]
+source_file="res://sprites/projetil.png"
+dest_files=["res://.godot/imported/projetil.png-413a9fd30d69c41b7f15cdb2646e2e09.ctex"]
 
 [params]
 
