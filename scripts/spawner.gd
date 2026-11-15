@@ -35,5 +35,7 @@ func _criar_anel() -> void:
 		# define a direção do voo do projétil
 		# pega o resultado de espaco_angulo e multiplica pra dar o angulo de disparo
 		
-		get_tree().current_scene.add_child(projectile)
+		get_tree().current_scene.add_child.call_deferred(projectile)
 		# coloca o projétil como filho da cena raiz, mas sem ser filho de spawner
+		# call_deferred adicionado pois o pai estava montando outras coisas
+		# e tentar criar os projéteis sobrecarregou ele
