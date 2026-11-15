@@ -2,7 +2,6 @@
 
 [ext_resource type="Texture2D" uid="uid://d2w454u1hbp5c" path="res://sprites/fundo_teste_verdadeiro.png" id="1_th188"]
 [ext_resource type="PackedScene" uid="uid://b73kn4kat6odq" path="res://scenes/player.tscn" id="2_p1qf1"]
-[ext_resource type="PackedScene" uid="uid://b4bigybn2etrf" path="res://scenes/projectile.tscn" id="3_p1qf1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_locnf"]
 size = Vector2(255.5, 10)
@@ -44,7 +43,3 @@ position = Vector2(261, 0)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="RightWall" unique_id=1586621548]
 position = Vector2(2.5, 120.5)
 shape = SubResource("RectangleShape2D_v7ee7")
-
-[node name="projectile" parent="." unique_id=936171889 instance=ExtResource("3_p1qf1")]
-position = Vector2(130, 30)
-scale = Vector2(5, 5)
