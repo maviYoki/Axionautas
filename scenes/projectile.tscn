@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b4bigybn2etrf"]
 
-[ext_resource type="Script" uid="uid://epjh2niqlwwe" path="res://scripts/projectile.gd" id="1_q3m7n"]
+[ext_resource type="Script" uid="uid://bpb5c2410ymsa" path="res://scripts/projectile.gd" id="1_q3m7n"]
 [ext_resource type="Texture2D" uid="uid://mldyhp7iu83r" path="res://sprites/projetil.png" id="2_q3m7n"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8uga1"]
@@ -19,3 +19,5 @@ shape = SubResource("CapsuleShape2D_8uga1")
 one_way_collision_margin = 0.0
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=24711383]
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

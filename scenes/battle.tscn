@@ -47,3 +47,4 @@ shape = SubResource("RectangleShape2D_v7ee7")
 
 [node name="projectile" parent="." unique_id=936171889 instance=ExtResource("3_p1qf1")]
 position = Vector2(130, 30)
+scale = Vector2(5, 5)
