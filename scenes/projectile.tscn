@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b4bigybn2etrf"]
 
-[ext_resource type="Script" uid="uid://bpb5c2410ymsa" path="res://scenes/projectile.gd" id="1_q3m7n"]
+[ext_resource type="Script" uid="uid://epjh2niqlwwe" path="res://scripts/projectile.gd" id="1_q3m7n"]
 [ext_resource type="Texture2D" uid="uid://mldyhp7iu83r" path="res://sprites/projetil.png" id="2_q3m7n"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8uga1"]
