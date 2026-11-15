@@ -1,3 +1,6 @@
 [gd_scene format=3 uid="uid://bxgnb511xd7lo"]
 
+[ext_resource type="Script" uid="uid://dd8iwgo337xtn" path="res://scripts/spawner.gd" id="1_2vbf6"]
+
 [node name="Spawner" type="Node2D" unique_id=1802903054]
+script = ExtResource("1_2vbf6")
