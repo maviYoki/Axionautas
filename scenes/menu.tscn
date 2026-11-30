@@ -1,0 +1,52 @@
+[gd_scene load_steps=2 format=3 uid="uid://bmenuaxionaut1"]
+
+[ext_resource type="Script" path="res://scripts/menu.gd" id="1_menu"]
+
+[node name="Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+
+[node name="Fundo" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.12, 0.14, 0.28, 1)
+
+[node name="Titulo" type="Label" parent="."]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 48.0
+offset_right = 248.0
+offset_bottom = 80.0
+theme_override_font_sizes/font_size = 22
+text = "Axionautas"
+horizontal_alignment = 1
+
+[node name="NovoJogo" type="Button" parent="."]
+layout_mode = 0
+offset_left = 58.0
+offset_top = 110.0
+offset_right = 198.0
+offset_bottom = 140.0
+theme_override_font_sizes/font_size = 14
+text = "Novo Jogo"
+
+[node name="Sair" type="Button" parent="."]
+layout_mode = 0
+offset_left = 58.0
+offset_top = 156.0
+offset_right = 198.0
+offset_bottom = 186.0
+theme_override_font_sizes/font_size = 14
+text = "Sair"
+
+[connection signal="pressed" from="NovoJogo" to="." method="_on_novo_jogo_pressed"]
+[connection signal="pressed" from="Sair" to="." method="_on_sair_pressed"]
