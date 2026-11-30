@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://berb0jfvniekd"]
+
+[ext_resource type="Script" uid="uid://dpnbdm2b6bmwm" path="res://addons/clickdev_plugplay/nodes/ClickdevEventSheet.gd" id="1_i85hu"]
+
+[node name="menu_principal" type="Control" unique_id=1512033414]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Button" type="Button" parent="." unique_id=2124832796]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 111.0
+offset_right = 219.0
+offset_bottom = 142.0
+text = "NOVO JOGO CARAMBA"
+
+[node name="ClickdevEventSheet" type="Node" parent="." unique_id=2051439381]
+script = ExtResource("1_i85hu")
+event_data = [{
+"actions": [{
+"params": {
+"path": "res://scenes/battle.tscn"
+},
+"type": "load_scene"
+}],
+"conditions": [{
+"negate": false,
+"params": {},
+"type": "mouse_left_clicked"
+}],
+"enabled": true,
+"label": "Event 1"
+}]
+metadata/_custom_type_script = "uid://dpnbdm2b6bmwm"
