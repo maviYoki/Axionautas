@@ -1,8 +1,119 @@
-[gd_scene load_steps=2 format=3 uid="uid://bmenuaxionaut1"]
+[gd_scene format=3 uid="uid://du6ascewf18im"]
 
-[ext_resource type="Script" path="res://scripts/menu.gd" id="1_menu"]
+[ext_resource type="Script" uid="uid://crnmterwti6ms" path="res://scripts/menu.gd" id="1_menu"]
+[ext_resource type="Texture2D" uid="uid://d302w3bdy2c00" path="res://sprites/fundos/fundo-menu.png" id="2_oi1it"]
+[ext_resource type="Texture2D" uid="uid://dpfdgxjdane08" path="res://sprites/ui/NewSprite9.png" id="3_painel"]
+[ext_resource type="FontFile" uid="uid://dfnhu0lxf17rw" path="res://fonts/Kenney Pixel Square.ttf" id="4_font"]
+[ext_resource type="Texture2D" uid="uid://bkrfojd1oc0y1" path="res://sprites/ui/HUD Menus Contrast Blue 2 (1).png" id="5_btn_tex"]
+[ext_resource type="Texture2D" uid="uid://bybu6jnkbkioj" path="res://sprites/personagens_batalha/division_battle_idle01.webp" id="6_div1"]
+[ext_resource type="Texture2D" uid="uid://bihcifhxwcaj2" path="res://sprites/personagens_batalha/division_battle_idle04.webp" id="7_div4"]
+[ext_resource type="Texture2D" uid="uid://dqv5fxr6sj8pm" path="res://sprites/personagens_batalha/division_battle_idle03.webp" id="8_div3"]
+[ext_resource type="Texture2D" uid="uid://bdaobj64s1ek0" path="res://sprites/personagens_batalha/division_battle_idle02.webp" id="9_div2"]
+[ext_resource type="Texture2D" uid="uid://c531t1y2b8w83" path="res://sprites/personagens_batalha/multiplication_battle_idle01.webp" id="10_mul1"]
+[ext_resource type="Texture2D" uid="uid://dh2jdkwomdvuu" path="res://sprites/personagens_batalha/multiplication_battle_idle04.webp" id="11_mul4"]
+[ext_resource type="Texture2D" uid="uid://cgj26ogu7x0o" path="res://sprites/personagens_batalha/multiplication_battle_idle03.webp" id="12_mul3"]
+[ext_resource type="Texture2D" uid="uid://bd0110ijj4c2x" path="res://sprites/personagens_batalha/multiplication_battle_idle02.webp" id="13_mul2"]
+[ext_resource type="Texture2D" uid="uid://bolhgxt8vg2v" path="res://sprites/personagens_batalha/addition_battle_idle01.webp" id="14_adi1"]
+[ext_resource type="Texture2D" uid="uid://cn3spj3is6w65" path="res://sprites/personagens_batalha/addition_battle_idle02.webp" id="15_adi2"]
+[ext_resource type="Texture2D" uid="uid://bp5ki3biayqaj" path="res://sprites/personagens_batalha/addition_battle_idle03.webp" id="16_adi3"]
+[ext_resource type="Texture2D" uid="uid://tnurki7ttar" path="res://sprites/personagens_batalha/addition_battle_idle04.webp" id="17_adi4"]
+[ext_resource type="Texture2D" uid="uid://c85ggmgugr6cr" path="res://sprites/personagens_batalha/subtration_battle_idle01.webp" id="18_sub1"]
+[ext_resource type="Texture2D" uid="uid://oee2lnaf1rvw" path="res://sprites/personagens_batalha/subtration_battle_idle02.webp" id="19_sub2"]
+[ext_resource type="Texture2D" uid="uid://bp7yxnr2sc28t" path="res://sprites/personagens_batalha/subtration_battle_idle03.webp" id="20_sub3"]
+[ext_resource type="Texture2D" uid="uid://mdvru421r0ph" path="res://sprites/personagens_batalha/subtration_battle_idle04.webp" id="21_sub4"]
 
-[node name="Menu" type="Control"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_normal"]
+texture = ExtResource("5_btn_tex")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pressed"]
+texture = ExtResource("5_btn_tex")
+modulate_color = Color(0.8, 0.8, 0.85, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hover"]
+texture = ExtResource("5_btn_tex")
+modulate_color = Color(1.2, 1.2, 1.2, 1)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_div"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_div1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_div4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_div3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_div2")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mul"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_mul1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_mul4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_mul3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_mul2")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_adi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_adi1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_adi2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_adi3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_adi4")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sub"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_sub1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_sub2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_sub3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_sub4")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="Menu" type="Control" unique_id=87896862]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,42 +122,95 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_menu")
 
-[node name="Fundo" type="ColorRect" parent="."]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0.12, 0.14, 0.28, 1)
-
-[node name="Titulo" type="Label" parent="."]
+[node name="Fundo" type="TextureRect" parent="." unique_id=332039481]
 layout_mode = 0
-offset_left = 8.0
-offset_top = 48.0
-offset_right = 248.0
-offset_bottom = 80.0
-theme_override_font_sizes/font_size = 22
-text = "Axionautas"
+offset_right = 256.0
+offset_bottom = 240.0
+texture = ExtResource("2_oi1it")
+expand_mode = 1
+
+[node name="PainelOpcoes" type="TextureRect" parent="." unique_id=1983924356]
+self_modulate = Color(1, 0, 1, 1)
+layout_mode = 0
+offset_left = 28.0
+offset_top = -1.0
+offset_right = 233.0
+offset_bottom = 132.0
+texture = ExtResource("3_painel")
+expand_mode = 1
+
+[node name="Titulo" type="Label" parent="." unique_id=60474841]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 22.0
+offset_right = 230.0
+offset_bottom = 46.0
+theme_override_colors/font_color = Color(0.90764415, 0.90756756, 0.9988536, 1)
+theme_override_colors/font_shadow_color = Color(0.16565639, 0.16565642, 0.16565639, 0.5254902)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 16
+text = "AXIONAUTAS"
 horizontal_alignment = 1
+vertical_alignment = 1
 
-[node name="NovoJogo" type="Button" parent="."]
+[node name="NovoJogo" type="Button" parent="." unique_id=626756215]
 layout_mode = 0
-offset_left = 58.0
-offset_top = 110.0
-offset_right = 198.0
-offset_bottom = 140.0
-theme_override_font_sizes/font_size = 14
+offset_left = 74.0
+offset_top = 52.0
+offset_right = 180.0
+offset_bottom = 78.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 12
+theme_override_styles/normal = SubResource("StyleBoxTexture_normal")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_pressed")
+theme_override_styles/hover = SubResource("StyleBoxTexture_hover")
+theme_override_styles/focus = SubResource("StyleBoxTexture_hover")
 text = "Novo Jogo"
 
-[node name="Sair" type="Button" parent="."]
+[node name="Sair" type="Button" parent="." unique_id=143088894]
 layout_mode = 0
-offset_left = 58.0
-offset_top = 156.0
-offset_right = 198.0
-offset_bottom = 186.0
-theme_override_font_sizes/font_size = 14
+offset_left = 90.0
+offset_top = 84.0
+offset_right = 164.0
+offset_bottom = 104.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = SubResource("StyleBoxTexture_normal")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_pressed")
+theme_override_styles/hover = SubResource("StyleBoxTexture_hover")
+theme_override_styles/focus = SubResource("StyleBoxTexture_hover")
 text = "Sair"
+
+[node name="PersonagemDivisao" type="AnimatedSprite2D" parent="." unique_id=901975536]
+position = Vector2(14, 144)
+sprite_frames = SubResource("SpriteFrames_div")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+
+[node name="PersonagemMult" type="AnimatedSprite2D" parent="." unique_id=692785495]
+position = Vector2(70, 107)
+sprite_frames = SubResource("SpriteFrames_mul")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+
+[node name="PersonagemAdi" type="AnimatedSprite2D" parent="." unique_id=1619891371]
+position = Vector2(148, 108)
+sprite_frames = SubResource("SpriteFrames_adi")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+
+[node name="PersonagemSub" type="AnimatedSprite2D" parent="." unique_id=1472260782]
+position = Vector2(198, 144)
+sprite_frames = SubResource("SpriteFrames_sub")
+animation = &"idle"
+autoplay = "idle"
+centered = false
 
 [connection signal="pressed" from="NovoJogo" to="." method="_on_novo_jogo_pressed"]
 [connection signal="pressed" from="Sair" to="." method="_on_sair_pressed"]

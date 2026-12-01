@@ -1,7 +1,8 @@
-[gd_scene load_steps=3 format=3 uid="uid://bbatalhaaxio01"]
+[gd_scene load_steps=4 format=3 uid="uid://bbatalhaaxio01"]
 
 [ext_resource type="Script" path="res://scripts/batalha.gd" id="1_bat"]
 [ext_resource type="PackedScene" uid="uid://vbhm4y0q88j4" path="res://scenes/battle.tscn" id="2_battle"]
+[ext_resource type="FontFile" path="res://fonts/Kenney Pixel.ttf" id="3_font"]
 
 [node name="Batalha" type="Node2D"]
 script = ExtResource("1_bat")
@@ -10,12 +11,59 @@ script = ExtResource("1_bat")
 
 [node name="UI" type="CanvasLayer" parent="."]
 
-[node name="Seguir" type="Button" parent="UI"]
-offset_left = 88.0
+[node name="TextoHP" type="Label" parent="UI"]
+offset_left = 10.0
 offset_top = 8.0
-offset_right = 168.0
-offset_bottom = 32.0
-theme_override_font_sizes/font_size = 10
-text = "Seguir"
+offset_right = 90.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(0.980392, 0.980392, 0.980392, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+text = "HP: 100"
 
-[connection signal="pressed" from="UI/Seguir" to="." method="_on_seguir_pressed"]
+[node name="TextoBoss" type="Label" parent="UI"]
+offset_left = 156.0
+offset_top = 8.0
+offset_right = 246.0
+offset_bottom = 26.0
+theme_override_colors/font_color = Color(1, 0.92, 0.25, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+text = "BOSS: 100%"
+horizontal_alignment = 2
+
+[node name="Equacao" type="Label" parent="UI"]
+offset_left = 68.0
+offset_top = 48.0
+offset_right = 196.0
+offset_bottom = 66.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+text = "2x + 6 = 14"
+horizontal_alignment = 1
+
+[node name="Tempo" type="Label" parent="UI"]
+offset_left = 100.0
+offset_top = 216.0
+offset_right = 164.0
+offset_bottom = 234.0
+theme_override_colors/font_color = Color(0.85, 0.95, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 14
+text = "6.0s"
+horizontal_alignment = 1
+
+[node name="TimerTurno" type="Timer" parent="."]
+wait_time = 6.0
+one_shot = true
+
+[connection signal="timeout" from="TimerTurno" to="." method="_on_timer_turno_timeout"]

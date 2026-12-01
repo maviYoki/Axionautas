@@ -1,18 +1,25 @@
-[gd_scene load_steps=4 format=3 uid="uid://ruouy8hqwaoy"]
+[gd_scene load_steps=7 format=3 uid="uid://ruouy8hqwaoy"]
 
 [ext_resource type="Script" path="res://scripts/boss.gd" id="1_boss"]
-[ext_resource type="Texture2D" uid="uid://c6a1u6jdu0isi" path="res://sprites/chefao.webp" id="2_tex"]
+[ext_resource type="Texture2D" path="res://sprites/boss/boos1.webp" id="2_b1"]
+[ext_resource type="Texture2D" path="res://sprites/boss/boss2.webp" id="3_b2"]
+[ext_resource type="Texture2D" path="res://sprites/boss/boss3.webp" id="4_b3"]
+[ext_resource type="Texture2D" path="res://sprites/boss/boss4.webp" id="5_b4"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_boss"]
-radius = 22.0
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_boss"]
+size = Vector2(60, 52)
 
 [node name="Boss" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 0
 script = ExtResource("1_boss")
-textura = ExtResource("2_tex")
+quadros_lista = Array[Texture2D]([ExtResource("2_b1"), ExtResource("3_b2"), ExtResource("4_b3"), ExtResource("5_b4")])
+textura = ExtResource("2_b1")
 quadros = 1
+fps = 3.33
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
-scale = Vector2(0.45, 0.45)
+scale = Vector2(0.5, 0.5)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-shape = SubResource("CircleShape2D_boss")
+shape = SubResource("RectangleShape2D_boss")

@@ -1,8 +1,13 @@
-[gd_scene load_steps=2 format=3 uid="uid://bfinalaxionaut1"]
+[gd_scene format=3 uid="uid://8jcrhersiwe7"]
 
-[ext_resource type="Script" path="res://scripts/final.gd" id="1_fin"]
+[ext_resource type="Script" uid="uid://cpdt5kvv5n3oh" path="res://scripts/final.gd" id="1_fin"]
+[ext_resource type="Texture2D" uid="uid://bky2vk42jvkww" path="res://sprites/fundos/fundo.webp" id="2_fundo"]
+[ext_resource type="FontFile" uid="uid://dfnhu0lxf17rw" path="res://fonts/Kenney Pixel Square.ttf" id="3_font_sq"]
+[ext_resource type="FontFile" uid="uid://d4bwf6jhtjbl2" path="res://fonts/Kenney Pixel.ttf" id="4_font_px"]
+[ext_resource type="Texture2D" uid="uid://bkrfojd1oc0y1" path="res://sprites/ui/HUD Menus Contrast Blue 2 (1).png" id="5_painel"]
+[ext_resource type="Texture2D" uid="uid://cn3r8npqaq0i7" path="res://sprites/ui/NewSprite8.png" id="6_2ksrq"]
 
-[node name="Final" type="Control"]
+[node name="Final" type="Control" unique_id=79803990]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,23 +16,63 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_fin")
 
-[node name="Fundo" type="ColorRect" parent="."]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0.1, 0.1, 0.14, 1)
-
-[node name="Texto" type="Label" parent="."]
+[node name="Fundo" type="TextureRect" parent="." unique_id=1929373368]
 layout_mode = 0
-offset_left = 12.0
-offset_top = 80.0
-offset_right = 244.0
-offset_bottom = 140.0
-theme_override_font_sizes/font_size = 12
-text = "Final
+offset_right = 256.0
+offset_bottom = 240.0
+texture = ExtResource("2_fundo")
+expand_mode = 1
+
+[node name="Resultado" type="Label" parent="." unique_id=767908736]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 18.0
+offset_right = 248.0
+offset_bottom = 66.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_font_sq")
+theme_override_font_sizes/font_size = 16
+text = "Parabéns você venceu!!"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="PainelCreditos" type="TextureRect" parent="." unique_id=1495775899]
+layout_mode = 0
+offset_top = 158.0
+offset_right = 256.0
+offset_bottom = 233.0
+texture = ExtResource("5_painel")
+expand_mode = 1
+
+[node name="Desenvolvedores" type="Label" parent="." unique_id=251441356]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 168.0
+offset_right = 246.0
+offset_bottom = 228.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_font_px")
+theme_override_font_sizes/font_size = 14
+text = "Código: Duda, Mavi  ·  Arte: Thiago  ·  Doc: Camila, Pedro
 Pressione Space para voltar ao menu."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="NewSprite8" type="Sprite2D" parent="." unique_id=287248830]
+position = Vector2(129, 101)
+scale = Vector2(5.5000005, 1.75)
+texture = ExtResource("6_2ksrq")
+
+[node name="Mensagem" type="Label" parent="." unique_id=1514056576]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 74.0
+offset_right = 248.0
+offset_bottom = 148.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_font_px")
+theme_override_font_sizes/font_size = 16
+text = "Mensagem"
 horizontal_alignment = 1
 autowrap_mode = 3

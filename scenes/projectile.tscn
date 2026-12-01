@@ -1,22 +1,24 @@
 [gd_scene format=3 uid="uid://b4bigybn2etrf"]
 
 [ext_resource type="Script" uid="uid://bpb5c2410ymsa" path="res://scripts/projectile.gd" id="1_q3m7n"]
-[ext_resource type="Texture2D" uid="uid://mldyhp7iu83r" path="res://sprites/projetil.png" id="2_q3m7n"]
+[ext_resource type="Texture2D" uid="uid://bieh3p7e3c841" path="res://sprites/ui/projetil.webp" id="2_q3m7n"]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8uga1"]
-radius = 6.0
-height = 12.0
+[sub_resource type="CircleShape2D" id="CircleShape2D_proj"]
+radius = 2.5
 
-[node name="projectile" type="Area2D" unique_id=251923648]
+[node name="projectile" type="Area2D" unique_id=1225926061]
+scale = Vector2(1.2, 1.2)
+collision_layer = 0
+collision_mask = 5
 script = ExtResource("1_q3m7n")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=476776507]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=97393466]
+scale = Vector2(0.5, 0.5)
 texture = ExtResource("2_q3m7n")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1503539192]
-shape = SubResource("CapsuleShape2D_8uga1")
-one_way_collision_margin = 0.0
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=906104745]
+shape = SubResource("CircleShape2D_proj")
 
-[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=24711383]
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1648914028]
 
 [connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

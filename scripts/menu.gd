@@ -1,6 +1,10 @@
 extends Control
 
-## Menu principal: começa o jogo ou fecha.
+## Menu principal: exibe os personagens, inicia o jogo ou fecha.
+
+
+func _ready() -> void:
+	$NovoJogo.grab_focus()
 
 
 func _on_novo_jogo_pressed() -> void:

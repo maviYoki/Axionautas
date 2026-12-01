@@ -1,6 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://bdialogobox001"]
+[gd_scene load_steps=4 format=3 uid="uid://bdialogobox001"]
 
 [ext_resource type="Script" path="res://scripts/dialogo_box.gd" id="1_dlg"]
+[ext_resource type="Texture2D" path="res://sprites/ui/HUD Menus Contrast Blue 2 (1).png" id="2_painel"]
+[ext_resource type="FontFile" path="res://fonts/Kenney Pixel.ttf" id="3_font"]
 
 [node name="DialogoBox" type="CanvasLayer"]
 layer = 10
@@ -16,19 +18,45 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="Painel" type="Panel" parent="Fundo"]
+[node name="Retrato" type="TextureRect" parent="Fundo"]
+visible = false
 layout_mode = 0
-offset_left = 8.0
-offset_top = 158.0
-offset_right = 248.0
+offset_left = 10.0
+offset_top = 72.0
+offset_right = 58.0
+offset_bottom = 168.0
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Painel" type="TextureRect" parent="Fundo"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 164.0
+offset_right = 250.0
 offset_bottom = 232.0
+texture = ExtResource("2_painel")
+expand_mode = 1
 
 [node name="Texto" type="Label" parent="Fundo/Painel"]
 layout_mode = 0
-offset_left = 8.0
-offset_top = 6.0
-offset_right = 232.0
-offset_bottom = 68.0
-theme_override_font_sizes/font_size = 10
+offset_left = 10.0
+offset_top = 8.0
+offset_right = 234.0
+offset_bottom = 54.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 14
 text = "..."
 autowrap_mode = 3
+
+[node name="Dica" type="Label" parent="Fundo/Painel"]
+layout_mode = 0
+offset_left = 150.0
+offset_top = 52.0
+offset_right = 234.0
+offset_bottom = 64.0
+theme_override_colors/font_color = Color(0.75, 0.85, 1, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 12
+text = "Space / E >>"
+horizontal_alignment = 2

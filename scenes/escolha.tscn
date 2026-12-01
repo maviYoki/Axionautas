@@ -1,8 +1,124 @@
-[gd_scene load_steps=2 format=3 uid="uid://bescolhaaxio01"]
+[gd_scene format=3 uid="uid://d0nuaxy0uos65"]
 
-[ext_resource type="Script" path="res://scripts/escolha.gd" id="1_esc"]
+[ext_resource type="Script" uid="uid://q0rrxnxmrpkm" path="res://scripts/escolha.gd" id="1_esc"]
+[ext_resource type="Texture2D" uid="uid://bky2vk42jvkww" path="res://sprites/fundos/fundo.webp" id="2_fundo"]
+[ext_resource type="FontFile" uid="uid://d4bwf6jhtjbl2" path="res://fonts/Kenney Pixel.ttf" id="3_font_px"]
+[ext_resource type="FontFile" uid="uid://dfnhu0lxf17rw" path="res://fonts/Kenney Pixel Square.ttf" id="4_font_sq"]
+[ext_resource type="Texture2D" uid="uid://cn3r8npqaq0i7" path="res://sprites/ui/NewSprite8.png" id="5_card"]
+[ext_resource type="Texture2D" uid="uid://bkrfojd1oc0y1" path="res://sprites/ui/HUD Menus Contrast Blue 2 (1).png" id="6_btn"]
+[ext_resource type="Texture2D" uid="uid://ddwq1pc3lb5hc" path="res://sprites/ui/NewSprite7.png" id="7_ico_div"]
+[ext_resource type="Texture2D" uid="uid://b61g8o5kppibo" path="res://sprites/ui/Icon_Multiplication.webp" id="8_ico_mul"]
+[ext_resource type="Texture2D" uid="uid://cci782qs2ccou" path="res://sprites/ui/Icon_Addition.webp" id="9_ico_adi"]
+[ext_resource type="Texture2D" uid="uid://cwwkhigxlp6mf" path="res://sprites/ui/Icon_Subtration.webp" id="10_ico_sub"]
+[ext_resource type="Texture2D" uid="uid://bybu6jnkbkioj" path="res://sprites/personagens_batalha/division_battle_idle01.webp" id="11_d1"]
+[ext_resource type="Texture2D" uid="uid://bihcifhxwcaj2" path="res://sprites/personagens_batalha/division_battle_idle04.webp" id="12_d4"]
+[ext_resource type="Texture2D" uid="uid://dqv5fxr6sj8pm" path="res://sprites/personagens_batalha/division_battle_idle03.webp" id="13_d3"]
+[ext_resource type="Texture2D" uid="uid://bdaobj64s1ek0" path="res://sprites/personagens_batalha/division_battle_idle02.webp" id="14_d2"]
+[ext_resource type="Texture2D" uid="uid://c531t1y2b8w83" path="res://sprites/personagens_batalha/multiplication_battle_idle01.webp" id="15_m1"]
+[ext_resource type="Texture2D" uid="uid://dh2jdkwomdvuu" path="res://sprites/personagens_batalha/multiplication_battle_idle04.webp" id="16_m4"]
+[ext_resource type="Texture2D" uid="uid://cgj26ogu7x0o" path="res://sprites/personagens_batalha/multiplication_battle_idle03.webp" id="17_m3"]
+[ext_resource type="Texture2D" uid="uid://bd0110ijj4c2x" path="res://sprites/personagens_batalha/multiplication_battle_idle02.webp" id="18_m2"]
+[ext_resource type="Texture2D" uid="uid://bolhgxt8vg2v" path="res://sprites/personagens_batalha/addition_battle_idle01.webp" id="19_a1"]
+[ext_resource type="Texture2D" uid="uid://cn3spj3is6w65" path="res://sprites/personagens_batalha/addition_battle_idle02.webp" id="20_a2"]
+[ext_resource type="Texture2D" uid="uid://bp5ki3biayqaj" path="res://sprites/personagens_batalha/addition_battle_idle03.webp" id="21_a3"]
+[ext_resource type="Texture2D" uid="uid://tnurki7ttar" path="res://sprites/personagens_batalha/addition_battle_idle04.webp" id="22_a4"]
+[ext_resource type="Texture2D" uid="uid://c85ggmgugr6cr" path="res://sprites/personagens_batalha/subtration_battle_idle01.webp" id="23_s1"]
+[ext_resource type="Texture2D" uid="uid://oee2lnaf1rvw" path="res://sprites/personagens_batalha/subtration_battle_idle02.webp" id="24_s2"]
+[ext_resource type="Texture2D" uid="uid://bp7yxnr2sc28t" path="res://sprites/personagens_batalha/subtration_battle_idle03.webp" id="25_s3"]
+[ext_resource type="Texture2D" uid="uid://mdvru421r0ph" path="res://sprites/personagens_batalha/subtration_battle_idle04.webp" id="26_s4"]
 
-[node name="Escolha" type="Control"]
+[sub_resource type="SpriteFrames" id="SF_div"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_d1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_d4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_d3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_d2")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SF_mul"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_m1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_m4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_m3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_m2")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SF_adi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_a1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_a2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_a3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_a4")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SF_sub"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("23_s1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_s2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_s3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_s4")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxTexture" id="SBT_normal"]
+texture = ExtResource("6_btn")
+
+[sub_resource type="StyleBoxTexture" id="SBT_hover"]
+texture = ExtResource("6_btn")
+modulate_color = Color(1.2, 1.2, 1.2, 1)
+
+[sub_resource type="StyleBoxTexture" id="SBT_disabled"]
+texture = ExtResource("6_btn")
+modulate_color = Color(0.45, 0.45, 0.45, 0.7)
+
+[node name="Escolha" type="Control" unique_id=1190682926]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,31 +127,255 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_esc")
 
-[node name="Fundo" type="ColorRect" parent="."]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0.16, 0.18, 0.3, 1)
-
-[node name="Texto" type="Label" parent="."]
+[node name="Fundo" type="TextureRect" parent="." unique_id=149793683]
 layout_mode = 0
-offset_left = 16.0
-offset_top = 70.0
-offset_right = 240.0
-offset_bottom = 110.0
+offset_right = 256.0
+offset_bottom = 240.0
+texture = ExtResource("2_fundo")
+expand_mode = 1
+
+[node name="TextoBoss" type="Label" parent="." unique_id=688238640]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 4.0
+offset_right = 128.0
+offset_bottom = 20.0
+theme_override_colors/font_color = Color(0.972549, 0.905882, 0.109804, 1)
+theme_override_fonts/font = ExtResource("3_font_px")
+theme_override_font_sizes/font_size = 16
+text = "BOSS: 100%"
+
+[node name="TextoHP" type="Label" parent="." unique_id=937353544]
+layout_mode = 0
+offset_left = 140.0
+offset_top = 4.0
+offset_right = 246.0
+offset_bottom = 20.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_font_px")
+theme_override_font_sizes/font_size = 16
+text = "HP: 100"
+horizontal_alignment = 2
+
+[node name="Equacao" type="Label" parent="." unique_id=1597348032]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 22.0
+offset_right = 248.0
+offset_bottom = 52.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("4_font_sq")
+theme_override_font_sizes/font_size = 18
+text = "2x + 6 = 14"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PersonagemDivisao" type="AnimatedSprite2D" parent="." unique_id=680546120]
+position = Vector2(7, 56)
+sprite_frames = SubResource("SF_div")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+
+[node name="PersonagemMult" type="AnimatedSprite2D" parent="." unique_id=42813246]
+position = Vector2(72, 54)
+sprite_frames = SubResource("SF_mul")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+
+[node name="PersonagemAdi" type="AnimatedSprite2D" parent="." unique_id=43336200]
+position = Vector2(135, 55)
+sprite_frames = SubResource("SF_adi")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+
+[node name="PersonagemSub" type="AnimatedSprite2D" parent="." unique_id=1490963511]
+position = Vector2(199, 55)
+sprite_frames = SubResource("SF_sub")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+
+[node name="CaixaFeedback" type="TextureRect" parent="." unique_id=128281280]
+z_index = 1
+layout_mode = 0
+offset_left = 6.0
+offset_top = 134.0
+offset_right = 250.0
+offset_bottom = 170.0
+texture = ExtResource("6_btn")
+expand_mode = 1
+
+[node name="Feedback" type="Label" parent="CaixaFeedback" unique_id=1564481477]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 3.0
+offset_right = 236.0
+offset_bottom = 33.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_font_px")
 theme_override_font_sizes/font_size = 12
-text = "Escolha"
+text = "Escolha uma operação! As outras 3 viram defesa."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="CardDiv" type="TextureRect" parent="." unique_id=563199783]
+layout_mode = 0
+offset_left = -2.0
+offset_top = 159.0
+offset_right = 79.0
+offset_bottom = 232.0
+texture = ExtResource("5_card")
+expand_mode = 1
+
+[node name="CardMul" type="TextureRect" parent="." unique_id=1990314953]
+layout_mode = 0
+offset_left = 59.0
+offset_top = 159.0
+offset_right = 140.0
+offset_bottom = 232.0
+texture = ExtResource("5_card")
+expand_mode = 1
+
+[node name="CardAdi" type="TextureRect" parent="." unique_id=742114214]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 159.0
+offset_right = 201.0
+offset_bottom = 232.0
+texture = ExtResource("5_card")
+expand_mode = 1
+
+[node name="CardSub" type="TextureRect" parent="." unique_id=1729989503]
+layout_mode = 0
+offset_left = 181.0
+offset_top = 159.0
+offset_right = 262.0
+offset_bottom = 232.0
+texture = ExtResource("5_card")
+expand_mode = 1
+
+[node name="NomeDiv" type="Label" parent="." unique_id=1953267840]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 173.0
+offset_right = 67.0
+offset_bottom = 189.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_font_px")
+theme_override_font_sizes/font_size = 14
+text = "Divisão"
 horizontal_alignment = 1
 
-[node name="Batalha" type="Button" parent="."]
+[node name="NomeMul" type="Label" parent="." unique_id=554610153]
 layout_mode = 0
-offset_left = 78.0
-offset_top = 140.0
-offset_right = 178.0
-offset_bottom = 168.0
-text = "Batalha"
+offset_left = 71.0
+offset_top = 175.0
+offset_right = 129.0
+offset_bottom = 191.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_font_px")
+theme_override_font_sizes/font_size = 12
+text = "Multiplicação"
+horizontal_alignment = 1
 
-[connection signal="pressed" from="Batalha" to="." method="_on_batalha_pressed"]
+[node name="NomeAdi" type="Label" parent="." unique_id=863559522]
+layout_mode = 0
+offset_left = 131.0
+offset_top = 173.0
+offset_right = 189.0
+offset_bottom = 189.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_font_px")
+theme_override_font_sizes/font_size = 14
+text = "Adição"
+horizontal_alignment = 1
+
+[node name="NomeSub" type="Label" parent="." unique_id=1256568040]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 173.0
+offset_right = 250.0
+offset_bottom = 189.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_font_px")
+theme_override_font_sizes/font_size = 14
+text = "Subtração"
+horizontal_alignment = 1
+
+[node name="BotaoDiv" type="Button" parent="." unique_id=262966157]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 197.0
+offset_right = 61.0
+offset_bottom = 220.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(0.65, 0.65, 0.65, 0.8)
+theme_override_fonts/font = ExtResource("3_font_px")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("SBT_normal")
+theme_override_styles/pressed = SubResource("SBT_hover")
+theme_override_styles/hover = SubResource("SBT_hover")
+theme_override_styles/disabled = SubResource("SBT_disabled")
+theme_override_styles/focus = SubResource("SBT_hover")
+text = "÷ 2"
+icon = ExtResource("7_ico_div")
+autowrap_trim_flags = 0
+
+[node name="BotaoMul" type="Button" parent="." unique_id=160568145]
+layout_mode = 0
+offset_left = 76.0
+offset_top = 197.0
+offset_right = 122.0
+offset_bottom = 220.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_font_px")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("SBT_normal")
+theme_override_styles/pressed = SubResource("SBT_hover")
+theme_override_styles/hover = SubResource("SBT_hover")
+theme_override_styles/focus = SubResource("SBT_hover")
+text = "× 2"
+icon = ExtResource("8_ico_mul")
+
+[node name="BotaoAdi" type="Button" parent="." unique_id=809595319]
+layout_mode = 0
+offset_left = 137.0
+offset_top = 195.0
+offset_right = 183.0
+offset_bottom = 218.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_font_px")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("SBT_normal")
+theme_override_styles/pressed = SubResource("SBT_hover")
+theme_override_styles/hover = SubResource("SBT_hover")
+theme_override_styles/focus = SubResource("SBT_hover")
+text = "+ 6"
+icon = ExtResource("9_ico_adi")
+
+[node name="BotaoSub" type="Button" parent="." unique_id=1673178442]
+layout_mode = 0
+offset_left = 198.0
+offset_top = 195.0
+offset_right = 244.0
+offset_bottom = 218.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_font_px")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("SBT_normal")
+theme_override_styles/pressed = SubResource("SBT_hover")
+theme_override_styles/hover = SubResource("SBT_hover")
+theme_override_styles/focus = SubResource("SBT_hover")
+text = "- 6"
+icon = ExtResource("10_ico_sub")
+
+[connection signal="pressed" from="BotaoDiv" to="." method="_on_botao_div_pressed"]
+[connection signal="pressed" from="BotaoMul" to="." method="_on_botao_mul_pressed"]
+[connection signal="pressed" from="BotaoAdi" to="." method="_on_botao_adi_pressed"]
+[connection signal="pressed" from="BotaoSub" to="." method="_on_botao_sub_pressed"]

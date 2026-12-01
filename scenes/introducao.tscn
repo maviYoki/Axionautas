@@ -1,41 +1,238 @@
-[gd_scene load_steps=2 format=3 uid="uid://bintroducao001"]
+[gd_scene load_steps=33 format=3 uid="uid://bintroducao001"]
 
 [ext_resource type="Script" path="res://scripts/introducao.gd" id="1_intro"]
+[ext_resource type="Texture2D" path="res://sprites/fundos/Tileset_02.webp" id="2_mapa"]
+[ext_resource type="PackedScene" uid="uid://b73kn4kat6odq" path="res://scenes/player.tscn" id="3_player"]
+[ext_resource type="PackedScene" uid="uid://bnpcaxionaut01" path="res://scenes/npc.tscn" id="4_npc"]
+[ext_resource type="PackedScene" uid="uid://bdialogobox001" path="res://scenes/dialogo_box.tscn" id="5_dlg"]
+[ext_resource type="FontFile" path="res://fonts/Kenney Pixel.ttf" id="6_font"]
+[ext_resource type="Texture2D" path="res://sprites/personagens_mapa/multiplicacao/PersonagemMultP.png" id="7_m1"]
+[ext_resource type="Texture2D" path="res://sprites/personagens_mapa/multiplicacao/PersonagemMultP2.png" id="8_m2"]
+[ext_resource type="Texture2D" path="res://sprites/personagens_batalha/Multiplication_dialogue01.webp" id="9_m_ret"]
+[ext_resource type="Texture2D" path="res://sprites/personagens_mapa/divisao/PersonagemDiviP.png" id="10_d1"]
+[ext_resource type="Texture2D" path="res://sprites/personagens_mapa/divisao/PersonagemDiviP2.png" id="11_d2"]
+[ext_resource type="Texture2D" path="res://sprites/personagens_batalha/Division_dialogue05 SORRINDO.webp" id="12_d_ret"]
+[ext_resource type="Texture2D" path="res://sprites/personagens_mapa/subtracao/PersonagemSubP.png" id="13_s1"]
+[ext_resource type="Texture2D" path="res://sprites/personagens_mapa/subtracao/PersonagemSubP2.png" id="14_s2"]
+[ext_resource type="Texture2D" path="res://sprites/personagens_batalha/Subtration_dialogueFOFO.webp" id="15_s_ret"]
+[ext_resource type="Texture2D" path="res://sprites/personagens_mapa/adicao/PersonagemAdiP.png" id="16_a1"]
+[ext_resource type="Texture2D" path="res://sprites/personagens_mapa/adicao/PersonagemAdiP2.png" id="17_a2"]
+[ext_resource type="Texture2D" path="res://sprites/personagens_batalha/Addition_dialogue05SORRINDO.webp" id="18_a_ret"]
 
-[node name="Introducao" type="Control"]
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+[sub_resource type="RectangleShape2D" id="Rect_w1"]
+size = Vector2(108, 76)
+
+[sub_resource type="RectangleShape2D" id="Rect_w2"]
+size = Vector2(92, 59)
+
+[sub_resource type="RectangleShape2D" id="Rect_w3"]
+size = Vector2(40, 26)
+
+[sub_resource type="RectangleShape2D" id="Rect_w4"]
+size = Vector2(78, 77)
+
+[sub_resource type="RectangleShape2D" id="Rect_w5"]
+size = Vector2(29, 82)
+
+[sub_resource type="RectangleShape2D" id="Rect_w6"]
+size = Vector2(27, 24)
+
+[sub_resource type="RectangleShape2D" id="Rect_w7"]
+size = Vector2(12, 13)
+
+[sub_resource type="RectangleShape2D" id="Rect_w8"]
+size = Vector2(10, 180)
+
+[sub_resource type="RectangleShape2D" id="Rect_w9"]
+size = Vector2(257, 10)
+
+[sub_resource type="RectangleShape2D" id="Rect_w10"]
+size = Vector2(47, 28)
+
+[sub_resource type="RectangleShape2D" id="Rect_w11"]
+size = Vector2(257, 10)
+
+[sub_resource type="RectangleShape2D" id="Rect_w12"]
+size = Vector2(14, 12)
+
+[sub_resource type="RectangleShape2D" id="Rect_w13"]
+size = Vector2(10, 240)
+
+[sub_resource type="RectangleShape2D" id="Rect_saida"]
+size = Vector2(32, 12)
+
+[sub_resource type="SpriteFrames" id="SF_mult"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_m1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_m2")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 4.0
+}]
+
+[sub_resource type="SpriteFrames" id="SF_divi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_d1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_d2")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 4.0
+}]
+
+[sub_resource type="SpriteFrames" id="SF_sub"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_s1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_s2")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 4.0
+}]
+
+[sub_resource type="SpriteFrames" id="SF_adi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_a1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_a2")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 4.0
+}]
+
+[node name="Introducao" type="Node2D"]
 script = ExtResource("1_intro")
 
-[node name="Fundo" type="ColorRect" parent="."]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0.18, 0.35, 0.22, 1)
+[node name="Mapa" type="Sprite2D" parent="."]
+texture = ExtResource("2_mapa")
+centered = false
 
-[node name="Texto" type="Label" parent="."]
-layout_mode = 0
-offset_left = 16.0
-offset_top = 70.0
-offset_right = 240.0
-offset_bottom = 120.0
+[node name="Paredes" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Parede1" type="CollisionShape2D" parent="Paredes"]
+position = Vector2(202, 38)
+shape = SubResource("Rect_w1")
+
+[node name="Parede2" type="CollisionShape2D" parent="Paredes"]
+position = Vector2(46, 29.5)
+shape = SubResource("Rect_w2")
+
+[node name="Parede3" type="CollisionShape2D" parent="Paredes"]
+position = Vector2(71, 63)
+shape = SubResource("Rect_w3")
+
+[node name="Parede4" type="CollisionShape2D" parent="Paredes"]
+position = Vector2(217, 200.5)
+shape = SubResource("Rect_w4")
+
+[node name="Parede5" type="CollisionShape2D" parent="Paredes"]
+position = Vector2(240.5, 121)
+shape = SubResource("Rect_w5")
+
+[node name="Parede6" type="CollisionShape2D" parent="Paredes"]
+position = Vector2(200.5, 119)
+shape = SubResource("Rect_w6")
+
+[node name="Parede7" type="CollisionShape2D" parent="Paredes"]
+position = Vector2(208, 140.5)
+shape = SubResource("Rect_w7")
+
+[node name="Parede8" type="CollisionShape2D" parent="Paredes"]
+position = Vector2(-5, 150)
+shape = SubResource("Rect_w8")
+
+[node name="Parede9" type="CollisionShape2D" parent="Paredes"]
+position = Vector2(128, 245.5)
+shape = SubResource("Rect_w9")
+
+[node name="Parede10" type="CollisionShape2D" parent="Paredes"]
+position = Vector2(202.5, 79)
+shape = SubResource("Rect_w10")
+
+[node name="Parede11" type="CollisionShape2D" parent="Paredes"]
+position = Vector2(128, -4.5)
+shape = SubResource("Rect_w11")
+
+[node name="Parede12" type="CollisionShape2D" parent="Paredes"]
+position = Vector2(56, 88)
+shape = SubResource("Rect_w12")
+
+[node name="ParedeDireita" type="CollisionShape2D" parent="Paredes"]
+position = Vector2(261, 120)
+shape = SubResource("Rect_w13")
+
+[node name="NpcMult" parent="." instance=ExtResource("4_npc")]
+position = Vector2(184, 140)
+id_npc = "mul"
+sprite_frames = SubResource("SF_mult")
+retrato = ExtResource("9_m_ret")
+falas = PackedStringArray("Sou a Multiplicação! Se eu NÃO for sua escolha, você fica mais rápido para desviar.")
+
+[node name="NpcDivi" parent="." instance=ExtResource("4_npc")]
+position = Vector2(60, 101)
+id_npc = "div"
+sprite_frames = SubResource("SF_divi")
+retrato = ExtResource("12_d_ret")
+falas = PackedStringArray("Sou a Divisão! Se eu NÃO for sua escolha, aparecem menos projéteis.")
+
+[node name="NpcSub" parent="." instance=ExtResource("4_npc")]
+position = Vector2(73, 84)
+id_npc = "sub"
+sprite_frames = SubResource("SF_sub")
+retrato = ExtResource("15_s_ret")
+falas = PackedStringArray("Sou a Subtração! Se eu NÃO for sua escolha, os projéteis causam menos dano.")
+
+[node name="NpcAdi" parent="." instance=ExtResource("4_npc")]
+position = Vector2(42, 97)
+id_npc = "adi"
+sprite_frames = SubResource("SF_adi")
+retrato = ExtResource("18_a_ret")
+falas = PackedStringArray("Sou a Adição! Se eu NÃO for sua escolha no turno, eu recupero 20 da sua vida.")
+
+[node name="Player" parent="." instance=ExtResource("3_player")]
+position = Vector2(113, 1)
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="Objetivo" type="Label" parent="HUD"]
+offset_left = 6.0
+offset_top = 4.0
+offset_right = 250.0
+offset_bottom = 20.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("6_font")
 theme_override_font_sizes/font_size = 12
-text = "Introdução"
-horizontal_alignment = 1
+text = "Converse com os Axionautas: 0/4"
 
-[node name="Seguir" type="Button" parent="."]
-layout_mode = 0
-offset_left = 78.0
-offset_top = 140.0
-offset_right = 178.0
-offset_bottom = 168.0
-text = "Seguir"
+[node name="DialogoBox" parent="." instance=ExtResource("5_dlg")]
 
-[connection signal="pressed" from="Seguir" to="." method="_on_seguir_pressed"]
+[node name="SaidaBoss" type="Area2D" parent="."]
+position = Vector2(152, 234)
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SaidaBoss"]
+shape = SubResource("Rect_saida")
+
+[connection signal="body_entered" from="SaidaBoss" to="." method="_on_saida_boss_body_entered"]

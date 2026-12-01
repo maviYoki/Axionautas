@@ -11,7 +11,7 @@ const DANO_BASE := 10
 const DANO_COM_SUBTRACAO := 5
 const VELOCIDADE_BASE := 80
 const VELOCIDADE_COM_MULTIPLICACAO := 160
-const PROJETEIS_BASE := 12
+const PROJETEIS_BASE := 24
 const PROJETEIS_COM_DIVISAO := 6
 
 @export var tipo: Tipo = Tipo.ADICAO

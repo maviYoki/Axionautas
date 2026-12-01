@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://yiaipxnmxgci"]
+
+[ext_resource type="Script" uid="uid://dcimiagotuph1" path="res://scripts/explicacao_vitoria.gd" id="1_exp"]
+[ext_resource type="Texture2D" uid="uid://bky2vk42jvkww" path="res://sprites/fundos/fundo.webp" id="2_fundo"]
+[ext_resource type="FontFile" uid="uid://dfnhu0lxf17rw" path="res://fonts/Kenney Pixel Square.ttf" id="3_font_sq"]
+[ext_resource type="FontFile" uid="uid://d4bwf6jhtjbl2" path="res://fonts/Kenney Pixel.ttf" id="4_font_px"]
+[ext_resource type="Texture2D" uid="uid://bkrfojd1oc0y1" path="res://sprites/ui/HUD Menus Contrast Blue 2 (1).png" id="5_painel"]
+
+[sub_resource type="StyleBoxTexture" id="SBT_normal"]
+texture = ExtResource("5_painel")
+
+[sub_resource type="StyleBoxTexture" id="SBT_hover"]
+texture = ExtResource("5_painel")
+modulate_color = Color(1.2, 1.2, 1.2, 1)
+
+[node name="ExplicacaoVitoria" type="Control" unique_id=1242728952]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_exp")
+
+[node name="Fundo" type="TextureRect" parent="." unique_id=2006536085]
+layout_mode = 0
+offset_right = 256.0
+offset_bottom = 240.0
+texture = ExtResource("2_fundo")
+expand_mode = 1
+
+[node name="Titulo" type="Label" parent="." unique_id=471379905]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 4.0
+offset_right = 248.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 0.92, 0.25, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("3_font_sq")
+theme_override_font_sizes/font_size = 11
+text = "COMO VOCÊ VENCEU!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Painel" type="TextureRect" parent="." unique_id=445334320]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 26.0
+offset_right = 250.0
+offset_bottom = 204.0
+texture = ExtResource("5_painel")
+expand_mode = 1
+
+[node name="Scroll" type="ScrollContainer" parent="Painel" unique_id=1317736620]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 25.0
+offset_right = 226.0
+offset_bottom = 152.0
+horizontal_scroll_mode = 0
+
+[node name="Resumo" type="Label" parent="Painel/Scroll" unique_id=2066019650]
+custom_minimum_size = Vector2(212, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_font_px")
+theme_override_font_sizes/font_size = 12
+text = "..."
+autowrap_mode = 3
+
+[node name="BotaoContinuar" type="Button" parent="." unique_id=1407750246]
+layout_mode = 0
+offset_left = 78.0
+offset_top = 208.0
+offset_right = 178.0
+offset_bottom = 234.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_font_px")
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("SBT_normal")
+theme_override_styles/pressed = SubResource("SBT_hover")
+theme_override_styles/hover = SubResource("SBT_hover")
+theme_override_styles/focus = SubResource("SBT_hover")
+text = "Continuar"
+
+[connection signal="pressed" from="BotaoContinuar" to="." method="_on_botao_continuar_pressed"]

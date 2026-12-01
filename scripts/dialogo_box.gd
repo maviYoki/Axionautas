@@ -1,10 +1,11 @@
 extends CanvasLayer
 
-## Caixa de falas. Space ou E mostra a próxima frase.
+## Caixa de falas reutilizável. Space ou E mostra a próxima frase.
 
 signal fechou
 
 @onready var rotulo: Label = $Fundo/Painel/Texto
+@onready var retrato_rect: TextureRect = $Fundo/Retrato
 
 var _falas: PackedStringArray = PackedStringArray()
 var _indice: int = 0
@@ -18,9 +19,15 @@ func esta_aberto() -> bool:
 	return visible
 
 
-func abrir(falas: PackedStringArray) -> void:
+func abrir(falas: PackedStringArray, retrato: Texture2D = null) -> void:
 	_falas = falas
 	_indice = 0
+	if retrato != null:
+		retrato_rect.texture = retrato
+		retrato_rect.visible = true
+	else:
+		retrato_rect.texture = null
+		retrato_rect.visible = false
 	visible = true
 	_mostrar()
 
@@ -39,6 +46,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	_indice += 1
 	if _indice >= _falas.size():
 		visible = false
+		retrato_rect.visible = false
 		fechou.emit()
 	else:
 		_mostrar()
