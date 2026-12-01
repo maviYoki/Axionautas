@@ -111,7 +111,7 @@ disponível em: [Axionautas.Netlify](https://axionautas.netlify.app/)
 - **Maria Vitória Borburema Possidonio** — Programação e Arquitetura de Software ([GitHub](https://github.com/maviYoki)).
 - **Thiago Henrique de Andrade Mendes** — Sprites e Animação ([GitHub](https://github.com/Thiago707)).
 - **Camila Peixe Muniz Gonçalves** — Documentação Científica ([GitHub](https://github.com/camilamuniz)).
-- **Pedro Gabriel Moreira** — Documentação Científica ([GitHub](https://github.com/usuario2)).
+- **Pedro Gabriel Moreira** — Documentação Científica ([GitHub](https://github.com/PedroGabrielMoreiraTech)).
 
 ### Autoria das artes
 
