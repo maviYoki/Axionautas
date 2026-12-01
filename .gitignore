@@ -1,3 +1,33 @@
 # Godot 4+ specific ignores
 .godot/
-/android/
+.android/
+
+# Builds Android locais
+.android/
+
+# Arquivos temporários
+*.tmp
+*.bak
+*.log
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Chaves e certificados privados
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ferramentas de IA
+.cursor/
+EOF
